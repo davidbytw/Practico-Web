@@ -1,1 +1,2 @@
-# Repo de practicos de Programacion web. \r ## Practico 1: hacer ./run.sh
+# Repo de practicos de Programacion web. 
+## Practico 1: hacer ./run.sh
